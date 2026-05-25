@@ -1,0 +1,8 @@
+/home/dev/Unity/Hub/Editor/6000.3.3f1/Editor/MismaShit/.utmp/RelWithDebInfo/484s5v1g/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/dev/Unity/Hub/Editor/6000.3.3f1/Editor/MismaShit/.utmp/RelWithDebInfo/484s5v1g/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/dev/Unity/Hub/Editor/6000.3.3f1/Editor/MismaShit/.utmp/RelWithDebInfo/484s5v1g/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/home/dev/Unity/Hub/Editor/6000.3.3f1/Editor/MismaShit/.utmp/RelWithDebInfo/484s5v1g/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/home/dev/Unity/Hub/Editor/6000.3.3f1/Editor/MismaShit/.utmp/RelWithDebInfo/484s5v1g/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
+/home/dev/Unity/Hub/Editor/6000.3.3f1/Editor/MismaShit/.utmp/RelWithDebInfo/484s5v1g/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+/home/dev/Unity/Hub/Editor/6000.3.3f1/Editor/MismaShit/.utmp/RelWithDebInfo/484s5v1g/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+/home/dev/Unity/Hub/Editor/6000.3.3f1/Editor/MismaShit/.utmp/RelWithDebInfo/484s5v1g/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir
